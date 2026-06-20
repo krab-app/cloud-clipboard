@@ -1,0 +1,20 @@
+{
+  "name": "cloud-clipboard",
+  "nodeVersion": "22.11.0",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cloudFunctions": {
+    "nodejs": {
+      "maxDuration": 30
+    }
+  },
+  "schedules": [
+    {
+      "name": "daily-room-cleanup",
+      "cron": "15 3 * * *",
+      "path": "/api/internal/cleanup",
+      "method": "POST",
+      "timezone": "UTC"
+    }
+  ]
+}
