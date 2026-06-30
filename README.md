@@ -21,6 +21,10 @@ edgeone pages dev
 
 The Pages cloud functions and Blob environment must first be linked to the project in the EdgeOne console. `npm run build` can be used to build only the frontend assets.
 
+## Scheduled Cleanup
+
+`edgeone.json` registers `blob-cleanup`, which calls `POST /api/internal/cleanup` once per day at `03:15 UTC`.
+
 ## Note
 
 * When the creator opens the root URL, they receive a QR code and a link. The first device to open the link automatically occupies the only second seat; subsequent visits are rejected.
